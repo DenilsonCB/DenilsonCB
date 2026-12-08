@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Brayan Denilson Choquehuanca Bedoya</h1>
-  <p><b>Estudiante de Ingeniería de Sistemas | Backend & Full-Stack Developer</b></p>
+  <p><b>Estudiante de Ingeniería de Sistemas | Backend Developer</b></p>
   <p>Universidad Nacional de San Agustín (UNSA) · Arequipa, Perú</p>
 
   <a href="mailto:bchoquehuancab@unsa.edu.pe">
@@ -16,9 +16,9 @@
 ### Sobre mí
 
 * Estudiante de Ingeniería de Sistemas en la Universidad Nacional de San Agustín (UNSA).
-* Base sólida en Programación Orientada a Objetos y estructuras de datos con **Java**, enfocada en el desarrollo **Backend y Full-Stack** con **Python (Django REST Framework)**, **PostgreSQL** y **React**.
+* Base sólida en Programación Orientada a Objetos y estructuras de datos con **Java**, enfocada en el desarrollo **Backend** con **Python (Django REST Framework)**, **PostgreSQL**.
 * Construyendo actualmente **[Nexus Marketplace](https://github.com/DenilsonCB/nexus-marketplace)**: arquitectura modular REST, autenticación JWT, transacciones ACID en PostgreSQL y CI con GitHub Actions.
-* Flujo de trabajo habitual en entornos **Linux**, contenedores **Docker** y control de versiones con **Git**; explorando **FastAPI** y **TypeScript**.
+* Flujo de trabajo habitual en entornos **Linux**, contenedores **Docker** y control de versiones con **Git**; explorando **FastAPI** y **React**.
 
 ---
 
